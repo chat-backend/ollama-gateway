@@ -1,9 +1,0 @@
-fastapi
-uvicorn
-httpx
-python-dotenv
-huggingface_hub
-pydantic
-python-multipart
-requests
-ollama-deployer
